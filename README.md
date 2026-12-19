@@ -16,6 +16,12 @@
 - **Architecture & modernization**: moving large legacy systems to modern stacks without stopping delivery
 - **Engineering leadership**: RFCs, code review, CI/CD quality gates, observability, security standards (ISO 27001 / SOC 2 level), mentoring and hiring
 
+#### Rattle projects
+
+[**Explore all eight projects →**](https://github.com/asdat/awesome-rattle) · [Try the browser playground](https://asdat.github.io/rattle-playground/)
+
+I use Rattle to explore small, checkable business rules, from partial refunds to crafting economies. The collection includes a GitHub Action, contract examples and links to the native proof runs.
+
 #### 📈 Selected results
 
 - A 2-person team plus AI agents delivered **2.2–3.4× more per FTE** than the team's own 5-year history
