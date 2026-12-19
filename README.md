@@ -18,9 +18,9 @@
 
 #### Rattle projects
 
-[**Explore all eight projects →**](https://github.com/asdat/awesome-rattle) · [Try the browser playground](https://asdat.github.io/rattle-playground/)
+[**Explore all nine projects →**](https://github.com/asdat/awesome-rattle) · [Try the browser playground](https://asdat.github.io/rattle-playground/)
 
-I use Rattle to explore small, checkable business rules, from partial refunds to crafting economies. The collection includes a GitHub Action, contract examples and links to the native proof runs.
+I use Rattle to explore small, checkable business rules, from partial refunds to crafting economies. [Agent Guard](https://github.com/asdat/rattle-agent-guard) checks approvals and spending limits before an agent calls a tool. The collection includes a GitHub Action, contract examples and links to the native proof runs.
 
 #### 📈 Selected results
 
