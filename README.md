@@ -27,6 +27,8 @@ I use Rattle to verify when AI agents may act, how much they can spend and how o
 | [AI Budget](https://github.com/asdat/rattle-ai-budget) | Agents share one spending cap. Settling a reservation releases unused funds and prevents a second charge against that reservation. | [AnTT](https://github.com/asdat/rattle-ai-budget/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-ai-budget/actions/workflows/check.yml) |
 | [Agent Guard](https://github.com/asdat/rattle-agent-guard) | Changing the target of an approved write invalidates the approval. A rejected request leaves every counter unchanged. | [AnTT](https://github.com/asdat/rattle-agent-guard/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-agent-guard/actions/workflows/check.yml) |
 
+**Agent Firewall 1.0 candidate** · [Team console tour](https://asdat.github.io/rattle-agent-runtime/team-guide.html) · [Private pilot](https://github.com/asdat/rattle-agent-runtime/tree/v1.0.0-rc.1/deploy) · [Retry experiments](https://github.com/asdat/rattle-agent-runtime/blob/v1.0.0-rc.1/RETRY.md)
+
 [Try the Agent Firewall Playground](https://asdat.github.io/rattle-agent-runtime/) · [Connect with REST, MCP, Python or TypeScript](https://github.com/asdat/rattle-agent-runtime/blob/main/INTEGRATION.md)
 
 The proofs cover the core functions. The host authenticates grants and approvals, supplies trusted prices, readings, time and current revocations, commits updates in order and enforces provider limits.
