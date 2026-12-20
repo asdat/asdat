@@ -15,7 +15,7 @@ I use Rattle to verify when AI agents may act, how much they can spend and how o
 
 | Project | Proven property | GitHub Actions |
 | --- | --- | --- |
-| [Agent Runtime](https://github.com/asdat/rattle-agent-runtime) | All nine rules must grant a ticket. One veto preserves balances, attempt counters and ticket history. | [AnTT](https://github.com/asdat/rattle-agent-runtime/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-agent-runtime/actions/workflows/check.yml) |
+| [Agent Runtime & Firewall](https://github.com/asdat/rattle-agent-runtime) | The MCP proxy requires all twelve checks. A veto preserves balances and attempts. High-risk calls need approval for the exact ticket. | [AnTT](https://github.com/asdat/rattle-agent-runtime/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-agent-runtime/actions/workflows/check.yml) |
 | [Token Meter](https://github.com/asdat/rattle-token-meter) | Cached tokens are priced once. The total equals the three line items and fits in u64. | [AnTT](https://github.com/asdat/rattle-token-meter/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-token-meter/actions/workflows/check.yml) |
 | [Quota Pool](https://github.com/asdat/rattle-quota-pool) | Private funds are used first. A rejected request leaves both balances and the request ID unchanged. | [AnTT](https://github.com/asdat/rattle-quota-pool/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-quota-pool/actions/workflows/check.yml) |
 | [Usage Ledger](https://github.com/asdat/rattle-usage-ledger) | Accepted deltas sum to the latest reading from a zero start. Replays and reports after finalization add nothing. | [AnTT](https://github.com/asdat/rattle-usage-ledger/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-usage-ledger/actions/workflows/check.yml) |
@@ -26,7 +26,7 @@ I use Rattle to verify when AI agents may act, how much they can spend and how o
 | [AI Budget](https://github.com/asdat/rattle-ai-budget) | Agents share one spending cap. Settling a reservation releases unused funds and prevents a second charge against that reservation. | [AnTT](https://github.com/asdat/rattle-ai-budget/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-ai-budget/actions/workflows/check.yml) |
 | [Agent Guard](https://github.com/asdat/rattle-agent-guard) | Changing the target of an approved write invalidates the approval. A rejected request leaves every counter unchanged. | [AnTT](https://github.com/asdat/rattle-agent-guard/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-agent-guard/actions/workflows/check.yml) |
 
-[Try the Agent Runtime simulator](https://github.com/asdat/rattle-agent-runtime#try-it-locally) · [Connect with REST, MCP, Python or TypeScript](https://github.com/asdat/rattle-agent-runtime/blob/main/INTEGRATION.md)
+[Try the Agent Firewall Playground](https://asdat.github.io/rattle-agent-runtime/) · [Connect with REST, MCP, Python or TypeScript](https://github.com/asdat/rattle-agent-runtime/blob/main/INTEGRATION.md)
 
 The proofs cover the core functions. The host authenticates grants and approvals, supplies trusted prices, readings, time and current revocations, commits updates in order and enforces provider limits.
 
