@@ -9,18 +9,25 @@
 
 ---
 
+#### Formally verified rules for AI agents
+
+I use Rattle to prove what an agent may do and how much it can spend. Both projects are open source under Apache 2.0.
+
+| Project | Proven property | GitHub Actions |
+| --- | --- | --- |
+| [AI Budget](https://github.com/asdat/rattle-ai-budget) | Agents share one spending cap. Settling a reservation releases unused funds and prevents a second charge against that reservation. | [AnTT](https://github.com/asdat/rattle-ai-budget/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-ai-budget/actions/workflows/check.yml) |
+| [Agent Guard](https://github.com/asdat/rattle-agent-guard) | Changing the target of an approved write invalidates the approval. A rejected request leaves every counter unchanged. | [AnTT](https://github.com/asdat/rattle-agent-guard/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-agent-guard/actions/workflows/check.yml) |
+
+The proofs cover the core functions. The host authenticates approvals, commits updates in order and enforces provider limits.
+
+[**Explore all ten Rattle projects →**](https://github.com/asdat/awesome-rattle) · [See the two-agent trace](https://github.com/asdat/rattle-ai-budget/blob/main/tests/team.expected) · [Try the playground](https://asdat.github.io/rattle-playground/)
+
 #### 🤖 What I work on
 
 - **AI-native delivery**: multi-agent engineering platforms (task → code → tests → review → release), agents that write and run e2e tests, AI tooling for product, HR and BD teams
 - **Semantic search & LLM products**: text and image embeddings (OpenAI CLIP, BAAI/bge), vector search (Qdrant), LLM product flows
 - **Architecture & modernization**: moving large legacy systems to modern stacks without stopping delivery
 - **Engineering leadership**: RFCs, code review, CI/CD quality gates, observability, security standards (ISO 27001 / SOC 2 level), mentoring and hiring
-
-#### Rattle projects
-
-[**Explore all ten projects →**](https://github.com/asdat/awesome-rattle) · [Try the browser playground](https://asdat.github.io/rattle-playground/)
-
-I use Rattle to explore small, checkable business rules, from partial refunds to crafting economies. [Agent Guard](https://github.com/asdat/rattle-agent-guard) checks approvals and spending limits before an agent calls a tool. [AI Budget](https://github.com/asdat/rattle-ai-budget) lets agents reserve funds from a shared budget and settle each reservation once. The collection includes a GitHub Action, contract examples and links to the native proof runs.
 
 #### 📈 Selected results
 
@@ -34,6 +41,8 @@ I use Rattle to explore small, checkable business rules, from partial refunds to
 #### 🛠 Stack
 
 **AI:** Claude Agent SDK · OpenAI API · CLIP · BAAI/bge · embeddings · Qdrant
+**Formal verification** · Rattle · AnTT · Z3
+
 **Backend:** Node.js · TypeScript · NestJS · Express · PHP · Symfony · Laravel · Python
 **Frontend:** Vue 3 · React · Angular · Storybook · Playwright
 **Data:** PostgreSQL · MySQL · Redis · DynamoDB · BigQuery · Elasticsearch · RabbitMQ
