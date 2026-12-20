@@ -11,10 +11,13 @@
 
 #### Formally verified rules for AI agents
 
-I use Rattle to verify when AI agents may act, how much they can spend and how operators can stop them. All six projects are open source under Apache 2.0.
+I use Rattle to verify when AI agents may act, how much they can spend and how operators can stop them. All nine projects are open source under Apache 2.0.
 
 | Project | Proven property | GitHub Actions |
 | --- | --- | --- |
+| [Token Meter](https://github.com/asdat/rattle-token-meter) | Cached tokens are priced once. The total equals the three line items and fits in u64. | [AnTT](https://github.com/asdat/rattle-token-meter/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-token-meter/actions/workflows/check.yml) |
+| [Quota Pool](https://github.com/asdat/rattle-quota-pool) | Private funds are used first. A rejected request leaves both balances and the request ID unchanged. | [AnTT](https://github.com/asdat/rattle-quota-pool/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-quota-pool/actions/workflows/check.yml) |
+| [Usage Ledger](https://github.com/asdat/rattle-usage-ledger) | Accepted deltas sum to the latest reading from a zero start. Replays and reports after finalization add nothing. | [AnTT](https://github.com/asdat/rattle-usage-ledger/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-usage-ledger/actions/workflows/check.yml) |
 | [Kill Switch](https://github.com/asdat/rattle-kill-switch) | One operator can stop new work. Two distinct operators must restart the gate, and tickets from before the stop stay invalid. | [AnTT](https://github.com/asdat/rattle-kill-switch/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-kill-switch/actions/workflows/check.yml) |
 | [Approval](https://github.com/asdat/rattle-approval) | Only the author can use an approval, once, after both designated reviewers vote. Either reviewer can veto before use. | [AnTT](https://github.com/asdat/rattle-approval/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-approval/actions/workflows/check.yml) |
 | [Rate Limiter](https://github.com/asdat/rattle-rate-limiter) | A bucket can spend only its starting balance plus refill. A throttled request gets the earliest retry delay if no other request consumes tokens. | [AnTT](https://github.com/asdat/rattle-rate-limiter/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-rate-limiter/actions/workflows/check.yml) |
@@ -22,9 +25,9 @@ I use Rattle to verify when AI agents may act, how much they can spend and how o
 | [AI Budget](https://github.com/asdat/rattle-ai-budget) | Agents share one spending cap. Settling a reservation releases unused funds and prevents a second charge against that reservation. | [AnTT](https://github.com/asdat/rattle-ai-budget/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-ai-budget/actions/workflows/check.yml) |
 | [Agent Guard](https://github.com/asdat/rattle-agent-guard) | Changing the target of an approved write invalidates the approval. A rejected request leaves every counter unchanged. | [AnTT](https://github.com/asdat/rattle-agent-guard/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-agent-guard/actions/workflows/check.yml) |
 
-The proofs cover the core functions. The host authenticates grants and approvals, supplies trusted time and current revocations, commits updates in order and enforces provider limits.
+The proofs cover the core functions. The host authenticates grants and approvals, supplies trusted prices, readings, time and current revocations, commits updates in order and enforces provider limits.
 
-[**Explore all fourteen Rattle projects →**](https://github.com/asdat/awesome-rattle) · [See the two-agent trace](https://github.com/asdat/rattle-ai-budget/blob/main/tests/team.expected) · [Try the playground](https://asdat.github.io/rattle-playground/)
+[**Explore all seventeen Rattle projects →**](https://github.com/asdat/awesome-rattle) · [See the two-agent trace](https://github.com/asdat/rattle-ai-budget/blob/main/tests/team.expected) · [Try the playground](https://asdat.github.io/rattle-playground/)
 
 #### 🤖 What I work on
 
