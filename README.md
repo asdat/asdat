@@ -11,10 +11,11 @@
 
 #### Formally verified rules for AI agents
 
-I use Rattle to prove what an agent may do, whose approval it needs, how often it can act and how much it can spend. All five projects are open source under Apache 2.0.
+I use Rattle to verify when AI agents may act, how much they can spend and how operators can stop them. All six projects are open source under Apache 2.0.
 
 | Project | Proven property | GitHub Actions |
 | --- | --- | --- |
+| [Kill Switch](https://github.com/asdat/rattle-kill-switch) | One operator can stop new work. Two distinct operators must restart the gate, and tickets from before the stop stay invalid. | [AnTT](https://github.com/asdat/rattle-kill-switch/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-kill-switch/actions/workflows/check.yml) |
 | [Approval](https://github.com/asdat/rattle-approval) | Only the author can use an approval, once, after both designated reviewers vote. Either reviewer can veto before use. | [AnTT](https://github.com/asdat/rattle-approval/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-approval/actions/workflows/check.yml) |
 | [Rate Limiter](https://github.com/asdat/rattle-rate-limiter) | A bucket can spend only its starting balance plus refill. A throttled request gets the earliest retry delay if no other request consumes tokens. | [AnTT](https://github.com/asdat/rattle-rate-limiter/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-rate-limiter/actions/workflows/check.yml) |
 | [Permissions](https://github.com/asdat/rattle-permissions) | Each delegation preserves the resource and can only narrow rights and lifetime. Revoking a grant blocks its descendants on the next full check. | [AnTT](https://github.com/asdat/rattle-permissions/actions/workflows/native.yml) · [Z3](https://github.com/asdat/rattle-permissions/actions/workflows/check.yml) |
@@ -23,7 +24,7 @@ I use Rattle to prove what an agent may do, whose approval it needs, how often i
 
 The proofs cover the core functions. The host authenticates grants and approvals, supplies trusted time and current revocations, commits updates in order and enforces provider limits.
 
-[**Explore all thirteen Rattle projects →**](https://github.com/asdat/awesome-rattle) · [See the two-agent trace](https://github.com/asdat/rattle-ai-budget/blob/main/tests/team.expected) · [Try the playground](https://asdat.github.io/rattle-playground/)
+[**Explore all fourteen Rattle projects →**](https://github.com/asdat/awesome-rattle) · [See the two-agent trace](https://github.com/asdat/rattle-ai-budget/blob/main/tests/team.expected) · [Try the playground](https://asdat.github.io/rattle-playground/)
 
 #### 🤖 What I work on
 
